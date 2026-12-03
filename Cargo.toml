@@ -1,0 +1,13 @@
+[package]
+name = "vellum"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Email preparation for isolated native system WebViews"
+repository = "https://github.com/quiddance/vellum"
+publish = false
+
+[dependencies]
+ammonia = "4.2.4"
+mail-parser = { version = "=0.11.4", features = ["full_encoding"] }
+serde = { version = "1", features = ["derive"] }
